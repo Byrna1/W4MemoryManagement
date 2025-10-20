@@ -1,0 +1,18 @@
+﻿  Particle.cpp
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244: '=': conversion from 'double' to 'T', possible loss of data
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:         with
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:         [
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:             T=float
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:         ]
+  (compiling source file 'Particle.cpp')
+  
+  ParticleSystem.cpp
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244: '=': conversion from 'double' to 'T', possible loss of data
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:         with
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:         [
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:             T=float
+D:\W4MemoryManagement\SFML-3.0.0_Template_Project\ParticleSystem.h(45,29): warning C4244:         ]
+  (compiling source file 'ParticleSystem.cpp')
+  
+  Generating Code...
+  SFML-3.0.0_Template_Project.vcxproj -> D:\W4MemoryManagement\Debug\SFML-3.0.0_Template_Project.exe
